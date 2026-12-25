@@ -1,4 +1,12 @@
 # Billy
+
+<div align="center">
+
+# **⚠️ DEPRECATED**
+## **Completely redesigned and rewritten → [GOBilly](https://github.com/serabobina/GOBilly)**
+
+</div>
+
 **Billy** — Remote Access Trojan (RAT) management tool with Telegram bot integration. Supports Linux and Windows.
 
 > ⚠️ **Legal Disclaimer**<br/>
